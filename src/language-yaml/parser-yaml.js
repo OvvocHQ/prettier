@@ -1,4 +1,4 @@
-import { parse as parseYaml } from "yaml-unist-parser/lib/parse.js";
+import { parse as parseYaml } from "yaml-unist-parser";
 import createError from "../common/parser-create-error.js";
 import { locEnd, locStart } from "./loc.js";
 import { hasIgnorePragma, hasPragma } from "./pragma.js";
