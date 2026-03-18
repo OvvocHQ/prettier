@@ -8535,7 +8535,7 @@ __metadata:
     wcwidth.js: "npm:2.0.0"
     yaml: "npm:1.10.2"
     yaml-test-suite: "npm:0.1.0"
-    yaml-unist-parser: "npm:2.2.1"
+    yaml-unist-parser: "npm:3.1.0"
   bin:
     prettier: ./bin/prettier.cjs
   languageName: unknown
@@ -10333,16 +10333,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"yaml-unist-parser@npm:2.2.1":
-  version: 2.2.1
-  resolution: "yaml-unist-parser@npm:2.2.1"
+"yaml-unist-parser@npm:3.1.0":
+  version: 3.1.0
+  resolution: "yaml-unist-parser@npm:3.1.0"
   dependencies:
-    yaml: "npm:^1.10.2"
-  checksum: 10/261817825ca6b754d6295d3d6b8ee82f60f138fdd2c13c57a68153ddbace1844192e458912236ac99cf83f369cff5a21a3581bfe1dc8d0fcea5c6f6a0689d226
+    yaml: "npm:^2.8.2"
+  checksum: 10/ce8f8bf89f8b76060757c7a10e232e394d4e4849af2702fcd5808308cfca9679954dc5b36e71be6cd752e5f7044e1d48c6e829d30ddb9624bccb63e4a1688892
   languageName: node
   linkType: hard
 
-"yaml@npm:1.10.2, yaml@npm:^1.10.2":
+"yaml@npm:1.10.2":
   version: 1.10.2
   resolution: "yaml@npm:1.10.2"
   checksum: 10/e088b37b4d4885b70b50c9fa1b7e54bd2e27f5c87205f9deaffd1fb293ab263d9c964feadb9817a7b129a5bf30a06582cb08750f810568ecc14f3cdbabb79cb3
